@@ -1,0 +1,1551 @@
+﻿Resolving dependencies...
+Downloading packages...
+  app_links 6.4.1 (7.0.0 available)
+  connectivity_plus 6.1.5 (7.0.0 available)
+  fl_chart 0.67.0 (1.2.0 available)
+  flutter_launcher_icons 0.13.1 (0.14.4 available)
+  flutter_lints 3.0.2 (6.0.0 available)
+  google_fonts 6.3.3 (8.0.2 available)
+  intl 0.19.0 (0.20.2 available)
+  lints 3.0.0 (6.1.0 available)
+  meta 1.17.0 (1.18.2 available)
+  mime 1.0.6 (2.0.0 available)
+  native_toolchain_c 0.17.5 (0.17.6 available)
+  permission_handler 11.4.0 (12.0.1 available)
+  permission_handler_android 12.1.0 (13.0.1 available)
+  share_plus 7.2.2 (12.0.1 available)
+  share_plus_platform_interface 3.4.0 (6.1.0 available)
+  test_api 0.7.10 (0.7.11 available)
+  vector_math 2.2.0 (2.3.0 available)
+  win32 5.15.0 (6.0.0 available)
+Got dependencies!
+18 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Running Gradle task 'assembleRelease'...                        
+flutter : lib/screens/all_screens.dart:2919:1: Error: Classes can't be declared inside other classes.
+At line:1 char:1
++ flutter build apk --release > build_output.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (lib/screens/all... other classes.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Try moving the class to the top-level.
+class _InvStat extends StatelessWidget {
+^^^^^
+lib/screens/all_screens.dart:2919:16: Error: Expected a class member, but got 'extends'.
+class _InvStat extends StatelessWidget {
+               ^^^^^^^
+lib/screens/all_screens.dart:2919:24: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _InvStat extends StatelessWidget {
+                       ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2936:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class _InvAction extends StatelessWidget {
+^^^^^
+lib/screens/all_screens.dart:2936:18: Error: Expected a class member, but got 'extends'.
+class _InvAction extends StatelessWidget {
+                 ^^^^^^^
+lib/screens/all_screens.dart:2936:26: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _InvAction extends StatelessWidget {
+                         ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2949:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class _InvoiceDetailSheet extends StatefulWidget {
+^^^^^
+lib/screens/all_screens.dart:2949:27: Error: Expected a class member, but got 'extends'.
+class _InvoiceDetailSheet extends StatefulWidget {
+                          ^^^^^^^
+lib/screens/all_screens.dart:2949:35: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _InvoiceDetailSheet extends StatefulWidget {
+                                  ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2956:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class _InvoiceDetailSheetState extends State<_InvoiceDetailSheet> {
+^^^^^
+lib/screens/all_screens.dart:2956:32: Error: Expected a class member, but got 'extends'.
+class _InvoiceDetailSheetState extends State<_InvoiceDetailSheet> {
+                               ^^^^^^^
+lib/screens/all_screens.dart:2956:40: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _InvoiceDetailSheetState extends State<_InvoiceDetailSheet> {
+                                       ^^^^^
+lib/screens/all_screens.dart:3031:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class _ScanBtn extends StatelessWidget {
+^^^^^
+lib/screens/all_screens.dart:3031:16: Error: Expected a class member, but got 'extends'.
+class _ScanBtn extends StatelessWidget {
+               ^^^^^^^
+lib/screens/all_screens.dart:3031:24: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _ScanBtn extends StatelessWidget {
+                       ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3050:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class SalesHistoryScreen extends StatefulWidget {
+^^^^^
+lib/screens/all_screens.dart:3050:26: Error: Expected a class member, but got 'extends'.
+class SalesHistoryScreen extends StatefulWidget {
+                         ^^^^^^^
+lib/screens/all_screens.dart:3050:34: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class SalesHistoryScreen extends StatefulWidget {
+                                 ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3056:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class _SalesHistoryScreenState extends State<SalesHistoryScreen> {
+^^^^^
+lib/screens/all_screens.dart:3056:32: Error: Expected a class member, but got 'extends'.
+class _SalesHistoryScreenState extends State<SalesHistoryScreen> {
+                               ^^^^^^^
+lib/screens/all_screens.dart:3056:40: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _SalesHistoryScreenState extends State<SalesHistoryScreen> {
+                                       ^^^^^
+lib/screens/all_screens.dart:3160:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class _SaleStat extends StatelessWidget {
+^^^^^
+lib/screens/all_screens.dart:3160:17: Error: Expected a class member, but got 'extends'.
+class _SaleStat extends StatelessWidget {
+                ^^^^^^^
+lib/screens/all_screens.dart:3160:25: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _SaleStat extends StatelessWidget {
+                        ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3179:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class CreditLedgerScreen extends StatefulWidget {
+^^^^^
+lib/screens/all_screens.dart:3179:26: Error: Expected a class member, but got 'extends'.
+class CreditLedgerScreen extends StatefulWidget {
+                         ^^^^^^^
+lib/screens/all_screens.dart:3179:34: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class CreditLedgerScreen extends StatefulWidget {
+                                 ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3185:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class _CreditLedgerScreenState extends State<CreditLedgerScreen> {
+^^^^^
+lib/screens/all_screens.dart:3185:32: Error: Expected a class member, but got 'extends'.
+class _CreditLedgerScreenState extends State<CreditLedgerScreen> {
+                               ^^^^^^^
+lib/screens/all_screens.dart:3185:40: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _CreditLedgerScreenState extends State<CreditLedgerScreen> {
+                                       ^^^^^
+lib/screens/all_screens.dart:3452:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class _CLStat extends StatelessWidget {
+^^^^^
+lib/screens/all_screens.dart:3452:15: Error: Expected a class member, but got 'extends'.
+class _CLStat extends StatelessWidget {
+              ^^^^^^^
+lib/screens/all_screens.dart:3452:23: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _CLStat extends StatelessWidget {
+                      ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3472:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class _StatChip extends StatelessWidget {
+^^^^^
+lib/screens/all_screens.dart:3472:17: Error: Expected a class member, but got 'extends'.
+class _StatChip extends StatelessWidget {
+                ^^^^^^^
+lib/screens/all_screens.dart:3472:25: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _StatChip extends StatelessWidget {
+                        ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3487:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class _TxnRow extends StatelessWidget {
+^^^^^
+lib/screens/all_screens.dart:3487:15: Error: Expected a class member, but got 'extends'.
+class _TxnRow extends StatelessWidget {
+              ^^^^^^^
+lib/screens/all_screens.dart:3487:23: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _TxnRow extends StatelessWidget {
+                      ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3513:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class PurchaseLedgerScreen extends StatefulWidget {
+^^^^^
+lib/screens/all_screens.dart:3513:28: Error: Expected a class member, but got 'extends'.
+class PurchaseLedgerScreen extends StatefulWidget {
+                           ^^^^^^^
+lib/screens/all_screens.dart:3513:36: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class PurchaseLedgerScreen extends StatefulWidget {
+                                   ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3519:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class _PurchaseLedgerScreenState extends State<PurchaseLedgerScreen> {
+^^^^^
+lib/screens/all_screens.dart:3519:34: Error: Expected a class member, but got 'extends'.
+class _PurchaseLedgerScreenState extends State<PurchaseLedgerScreen> {
+                                 ^^^^^^^
+lib/screens/all_screens.dart:3519:42: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _PurchaseLedgerScreenState extends State<PurchaseLedgerScreen> {
+                                         ^^^^^
+lib/screens/all_screens.dart:3835:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class ProfitLossScreen extends StatefulWidget {
+^^^^^
+lib/screens/all_screens.dart:3835:24: Error: Expected a class member, but got 'extends'.
+class ProfitLossScreen extends StatefulWidget {
+                       ^^^^^^^
+lib/screens/all_screens.dart:3835:32: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class ProfitLossScreen extends StatefulWidget {
+                               ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3841:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class _ProfitLossScreenState extends State<ProfitLossScreen> {
+^^^^^
+lib/screens/all_screens.dart:3841:30: Error: Expected a class member, but got 'extends'.
+class _ProfitLossScreenState extends State<ProfitLossScreen> {
+                             ^^^^^^^
+lib/screens/all_screens.dart:3841:38: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _ProfitLossScreenState extends State<ProfitLossScreen> {
+                                     ^^^^^
+lib/screens/all_screens.dart:3911:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class _PLCard extends StatelessWidget {
+^^^^^
+lib/screens/all_screens.dart:3911:15: Error: Expected a class member, but got 'extends'.
+class _PLCard extends StatelessWidget {
+              ^^^^^^^
+lib/screens/all_screens.dart:3911:23: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _PLCard extends StatelessWidget {
+                      ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3931:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class DistributorsScreen extends StatefulWidget {
+^^^^^
+lib/screens/all_screens.dart:3931:26: Error: Expected a class member, but got 'extends'.
+class DistributorsScreen extends StatefulWidget {
+                         ^^^^^^^
+lib/screens/all_screens.dart:3931:34: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class DistributorsScreen extends StatefulWidget {
+                                 ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3937:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class _DistributorsScreenState extends State<DistributorsScreen> {
+^^^^^
+lib/screens/all_screens.dart:3937:32: Error: Expected a class member, but got 'extends'.
+class _DistributorsScreenState extends State<DistributorsScreen> {
+                               ^^^^^^^
+lib/screens/all_screens.dart:3937:40: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _DistributorsScreenState extends State<DistributorsScreen> {
+                                       ^^^^^
+lib/screens/all_screens.dart:4069:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class ShopProfileScreen extends StatefulWidget {
+^^^^^
+lib/screens/all_screens.dart:4069:25: Error: Expected a class member, but got 'extends'.
+class ShopProfileScreen extends StatefulWidget {
+                        ^^^^^^^
+lib/screens/all_screens.dart:4069:33: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class ShopProfileScreen extends StatefulWidget {
+                                ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:4075:1: Error: Classes can't be declared inside other classes.
+Try moving the class to the top-level.
+class _ShopProfileScreenState extends State<ShopProfileScreen> {
+^^^^^
+lib/screens/all_screens.dart:4075:31: Error: Expected a class member, but got 'extends'.
+class _ShopProfileScreenState extends State<ShopProfileScreen> {
+                              ^^^^^^^
+lib/screens/all_screens.dart:4075:39: Error: A method declaration needs an explicit list of parameters.
+Try adding a parameter list to the method declaration.
+class _ShopProfileScreenState extends State<ShopProfileScreen> {
+                                      ^^^^^
+lib/screens/all_screens.dart:2032:10: Error: '_amountInWords' is already declared in this scope.
+  String _amountInWords(double amount) {
+         ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:1991:8: Context: Previous declaration of '_amountInWords'.
+String _amountInWords(double amount) {
+       ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2936:26: Error: 'StatelessWidget' is already declared in this scope.
+class _InvAction extends StatelessWidget {
+                         ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2919:24: Context: Previous declaration of 'StatelessWidget'.
+class _InvStat extends StatelessWidget {
+                       ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3031:24: Error: 'StatelessWidget' is already declared in this scope.
+class _ScanBtn extends StatelessWidget {
+                       ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2919:24: Context: Previous declaration of 'StatelessWidget'.
+class _InvStat extends StatelessWidget {
+                       ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3160:25: Error: 'StatelessWidget' is already declared in this scope.
+class _SaleStat extends StatelessWidget {
+                        ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2919:24: Context: Previous declaration of 'StatelessWidget'.
+class _InvStat extends StatelessWidget {
+                       ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3452:23: Error: 'StatelessWidget' is already declared in this scope.
+class _CLStat extends StatelessWidget {
+                      ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2919:24: Context: Previous declaration of 'StatelessWidget'.
+class _InvStat extends StatelessWidget {
+                       ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3472:25: Error: 'StatelessWidget' is already declared in this scope.
+class _StatChip extends StatelessWidget {
+                        ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2919:24: Context: Previous declaration of 'StatelessWidget'.
+class _InvStat extends StatelessWidget {
+                       ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3487:23: Error: 'StatelessWidget' is already declared in this scope.
+class _TxnRow extends StatelessWidget {
+                      ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2919:24: Context: Previous declaration of 'StatelessWidget'.
+class _InvStat extends StatelessWidget {
+                       ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3911:23: Error: 'StatelessWidget' is already declared in this scope.
+class _PLCard extends StatelessWidget {
+                      ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2919:24: Context: Previous declaration of 'StatelessWidget'.
+class _InvStat extends StatelessWidget {
+                       ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3050:34: Error: 'StatefulWidget' is already declared in this scope.
+class SalesHistoryScreen extends StatefulWidget {
+                                 ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2949:35: Context: Previous declaration of 'StatefulWidget'.
+class _InvoiceDetailSheet extends StatefulWidget {
+                                  ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3179:34: Error: 'StatefulWidget' is already declared in this scope.
+class CreditLedgerScreen extends StatefulWidget {
+                                 ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2949:35: Context: Previous declaration of 'StatefulWidget'.
+class _InvoiceDetailSheet extends StatefulWidget {
+                                  ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3513:36: Error: 'StatefulWidget' is already declared in this scope.
+class PurchaseLedgerScreen extends StatefulWidget {
+                                   ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2949:35: Context: Previous declaration of 'StatefulWidget'.
+class _InvoiceDetailSheet extends StatefulWidget {
+                                  ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3835:32: Error: 'StatefulWidget' is already declared in this scope.
+class ProfitLossScreen extends StatefulWidget {
+                               ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2949:35: Context: Previous declaration of 'StatefulWidget'.
+class _InvoiceDetailSheet extends StatefulWidget {
+                                  ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3931:34: Error: 'StatefulWidget' is already declared in this scope.
+class DistributorsScreen extends StatefulWidget {
+                                 ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2949:35: Context: Previous declaration of 'StatefulWidget'.
+class _InvoiceDetailSheet extends StatefulWidget {
+                                  ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:4069:33: Error: 'StatefulWidget' is already declared in this scope.
+class ShopProfileScreen extends StatefulWidget {
+                                ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2949:35: Context: Previous declaration of 'StatefulWidget'.
+class _InvoiceDetailSheet extends StatefulWidget {
+                                  ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3056:40: Error: 'State' is already declared in this scope.
+class _SalesHistoryScreenState extends State<SalesHistoryScreen> {
+                                       ^^^^^
+lib/screens/all_screens.dart:2956:40: Context: Previous declaration of 'State'.
+class _InvoiceDetailSheetState extends State<_InvoiceDetailSheet> {
+                                       ^^^^^
+lib/screens/all_screens.dart:3185:40: Error: 'State' is already declared in this scope.
+class _CreditLedgerScreenState extends State<CreditLedgerScreen> {
+                                       ^^^^^
+lib/screens/all_screens.dart:2956:40: Context: Previous declaration of 'State'.
+class _InvoiceDetailSheetState extends State<_InvoiceDetailSheet> {
+                                       ^^^^^
+lib/screens/all_screens.dart:3519:42: Error: 'State' is already declared in this scope.
+class _PurchaseLedgerScreenState extends State<PurchaseLedgerScreen> {
+                                         ^^^^^
+lib/screens/all_screens.dart:2956:40: Context: Previous declaration of 'State'.
+class _InvoiceDetailSheetState extends State<_InvoiceDetailSheet> {
+                                       ^^^^^
+lib/screens/all_screens.dart:3841:38: Error: 'State' is already declared in this scope.
+class _ProfitLossScreenState extends State<ProfitLossScreen> {
+                                     ^^^^^
+lib/screens/all_screens.dart:2956:40: Context: Previous declaration of 'State'.
+class _InvoiceDetailSheetState extends State<_InvoiceDetailSheet> {
+                                       ^^^^^
+lib/screens/all_screens.dart:3937:40: Error: 'State' is already declared in this scope.
+class _DistributorsScreenState extends State<DistributorsScreen> {
+                                       ^^^^^
+lib/screens/all_screens.dart:2956:40: Context: Previous declaration of 'State'.
+class _InvoiceDetailSheetState extends State<_InvoiceDetailSheet> {
+                                       ^^^^^
+lib/screens/all_screens.dart:4075:39: Error: 'State' is already declared in this scope.
+class _ShopProfileScreenState extends State<ShopProfileScreen> {
+                                      ^^^^^
+lib/screens/all_screens.dart:2956:40: Context: Previous declaration of 'State'.
+class _InvoiceDetailSheetState extends State<_InvoiceDetailSheet> {
+                                       ^^^^^
+lib/main.dart:127:33: Error: Not a constant expression.
+    Nav.salesHistory   => const SalesHistoryScreen(),
+                                ^^^^^^^^^^^^^^^^^^
+lib/main.dart:128:33: Error: Not a constant expression.
+    Nav.creditLedger   => const CreditLedgerScreen(),
+                                ^^^^^^^^^^^^^^^^^^
+lib/main.dart:129:33: Error: Not a constant expression.
+    Nav.profitLoss     => const ProfitLossScreen(),
+                                ^^^^^^^^^^^^^^^^
+lib/main.dart:130:33: Error: Not a constant expression.
+    Nav.purchaseLedger => const PurchaseLedgerScreen(),
+                                ^^^^^^^^^^^^^^^^^^^^
+lib/main.dart:131:33: Error: Not a constant expression.
+    Nav.distributors   => const DistributorsScreen(),
+                                ^^^^^^^^^^^^^^^^^^
+lib/main.dart:132:33: Error: Not a constant expression.
+    Nav.shopProfile    => const ShopProfileScreen(),
+                                ^^^^^^^^^^^^^^^^^
+lib/theme/t.dart:77:16: Error: The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.
+ - 'CardTheme' is from 'package:flutter/src/material/card_theme.dart' 
+('/C:/flutter/packages/flutter/lib/src/material/card_theme.dart').
+ - 'CardThemeData' is from 'package:flutter/src/material/card_theme.dart' 
+('/C:/flutter/packages/flutter/lib/src/material/card_theme.dart').
+    cardTheme: CardTheme(
+               ^
+lib/services/subscription_service.dart:100:19: Error: The argument type 'List<int>' can't be assigned to the parameter 
+type 'Uint8List'.
+ - 'List' is from 'dart:core'.
+ - 'Uint8List' is from 'dart:typed_data'.
+      path, bytes as List<int>,
+                  ^
+lib/services/subscription_service.dart:168:38: Error: The operator '+' isn't defined for the type 'FutureOr<int>'.
+Try correcting the operator to an existing operator, or defining a '+' operator.
+    return packs.fold(0, (s, p) => s + p.remaining);
+                                     ^
+lib/screens/dashboard_screen.dart:134:75: Error: 'fmtRs' is imported from both 
+'package:stockpharm360/services/db.dart' and 'package:stockpharm360/theme/t.dart'.
+                Expanded(child: StatCard(label: 'INVENTORY VALUE', value: fmtRs(s.inventoryValue),
+                                                                          ^^^^^
+lib/screens/dashboard_screen.dart:138:73: Error: 'fmtRs' is imported from both 
+'package:stockpharm360/services/db.dart' and 'package:stockpharm360/theme/t.dart'.
+                Expanded(child: StatCard(label: 'TOTAL REVENUE', value: fmtRs(s.totalRevenue),
+                                                                        ^^^^^
+lib/screens/dashboard_screen.dart:144:72: Error: 'fmtRs' is imported from both 
+'package:stockpharm360/services/db.dart' and 'package:stockpharm360/theme/t.dart'.
+                Expanded(child: StatCard(label: 'GROSS PROFIT', value: fmtRs(s.grossProfit),
+                                                                       ^^^^^
+lib/screens/dashboard_screen.dart:148:73: Error: 'fmtRs' is imported from both 
+'package:stockpharm360/services/db.dart' and 'package:stockpharm360/theme/t.dart'.
+                Expanded(child: StatCard(label: 'GST COLLECTED', value: fmtRs(s.gstCollected),
+                                                                        ^^^^^
+lib/screens/dashboard_screen.dart:170:36: Error: 'fmtRs' is imported from both 
+'package:stockpharm360/services/db.dart' and 'package:stockpharm360/theme/t.dart'.
+                    child: Text('${fmtRs(s.totalRevenue)} total',
+                                   ^^^^^
+lib/screens/dashboard_screen.dart:239:51: Error: 'fmtRs' is imported from both 
+'package:stockpharm360/services/db.dart' and 'package:stockpharm360/theme/t.dart'.
+                    Expanded(flex: 2, child: Text(fmtRs(inv.total),
+                                                  ^^^^^
+lib/screens/dashboard_screen.dart:244:18: Error: Expected ']' before this.
+                )),
+                 ^
+lib/screens/all_screens.dart:570:47: Error: Expected ',' before this.
+          _snack(context, 'Error saving \${r['name']!.text}: \$e', error: true);
+                                              ^^^^
+lib/screens/all_screens.dart:570:51: Error: Expected ',' before this.
+          _snack(context, 'Error saving \${r['name']!.text}: \$e', error: true);
+                                                  ^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:570:17: Error: Too many positional arguments: 2 allowed, but 4 found.
+Try removing the extra positional arguments.
+          _snack(context, 'Error saving \${r['name']!.text}: \$e', error: true);
+                ^
+lib/screens/all_screens.dart:57:6: Context: Found this candidate, but the arguments don't match.
+void _snack(BuildContext ctx, String msg, {bool error = false}) =>
+     ^^^^^^
+lib/screens/all_screens.dart:614:81: Error: Expected ',' before this.
+        _snack(context, '\${savedIds.length} medicine\${savedIds.length != 1 ? 's' : ''} saved'
+                                                                                ^
+lib/screens/all_screens.dart:614:82: Error: Expected ',' before this.
+        _snack(context, '\${savedIds.length} medicine\${savedIds.length != 1 ? 's' : ''} saved'
+                                                                                 ^^^^^
+lib/screens/all_screens.dart:615:52: Error: Expected ',' before this.
+            '\${distName.isNotEmpty ? ' + purchase logged' : ''}');
+                                                   ^^^^^^
+lib/screens/all_screens.dart:615:58: Error: Expected ',' before this.
+            '\${distName.isNotEmpty ? ' + purchase logged' : ''}');
+                                                         ^^^^^
+lib/screens/all_screens.dart:614:15: Error: Too many positional arguments: 2 allowed, but 6 found.
+Try removing the extra positional arguments.
+        _snack(context, '\${savedIds.length} medicine\${savedIds.length != 1 ? 's' : ''} saved'
+              ^
+lib/screens/all_screens.dart:57:6: Context: Found this candidate, but the arguments don't match.
+void _snack(BuildContext ctx, String msg, {bool error = false}) =>
+     ^^^^^^
+lib/screens/all_screens.dart:710:27: Error: The method '_ScanBtn' isn't defined for the type '_AddMedicineScreenState'.
+ - '_AddMedicineScreenState' is from 'package:stockpharm360/screens/all_screens.dart' ('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_ScanBtn'.
+          Expanded(child: _ScanBtn(Icons.camera_alt_rounded, 'Camera',
+                          ^^^^^^^^
+lib/screens/all_screens.dart:713:27: Error: The method '_ScanBtn' isn't defined for the type '_AddMedicineScreenState'.
+ - '_AddMedicineScreenState' is from 'package:stockpharm360/screens/all_screens.dart' ('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_ScanBtn'.
+          Expanded(child: _ScanBtn(Icons.photo_library_rounded, 'Gallery',
+                          ^^^^^^^^
+lib/screens/all_screens.dart:1125:8: Error: Expected ';' after this.
+      ]),
+       ^
+lib/screens/all_screens.dart:1125:9: Error: Expected an identifier, but got ','.
+Try inserting an identifier before ','.
+      ]),
+        ^
+lib/screens/all_screens.dart:1125:9: Error: Unexpected token ';'.
+      ]),
+        ^
+lib/screens/all_screens.dart:1126:5: Error: Expected an identifier, but got ')'.
+Try inserting an identifier before ')'.
+    );
+    ^
+lib/screens/all_screens.dart:1125:9: Error: Expected ';' after this.
+      ]),
+        ^
+lib/screens/all_screens.dart:1126:5: Error: Unexpected token ';'.
+    );
+    ^
+lib/screens/all_screens.dart:2150:70: Error: The argument type 'Color' can't be assigned to the parameter type 
+'PdfColor'.
+ - 'Color' is from 'dart:ui'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _totRow('SUBTOTAL', _fmt(_subtotal - _totalGst), T.t3, T.t1),
+                                                                     ^
+lib/screens/all_screens.dart:2150:76: Error: The argument type 'Color' can't be assigned to the parameter type 
+'PdfColor'.
+ - 'Color' is from 'dart:ui'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _totRow('SUBTOTAL', _fmt(_subtotal - _totalGst), T.t3, T.t1),
+                                                                           ^
+lib/screens/all_screens.dart:2150:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+ - 'Widget/*2*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+                  _totRow('SUBTOTAL', _fmt(_subtotal - _totalGst), T.t3, T.t1),
+                  ^
+lib/screens/all_screens.dart:2151:53: Error: The argument type 'Color' can't be assigned to the parameter type 
+'PdfColor'.
+ - 'Color' is from 'dart:ui'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _totRow('GST', _fmt(_totalGst), T.t3, T.red),
+                                                    ^
+lib/screens/all_screens.dart:2151:59: Error: The argument type 'Color' can't be assigned to the parameter type 
+'PdfColor'.
+ - 'Color' is from 'dart:ui'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _totRow('GST', _fmt(_totalGst), T.t3, T.red),
+                                                          ^
+lib/screens/all_screens.dart:2151:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+ - 'Widget/*2*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+                  _totRow('GST', _fmt(_totalGst), T.t3, T.red),
+                  ^
+lib/screens/all_screens.dart:2152:70: Error: No named parameter with the name 'big'.
+                  _totRow('GRAND TOTAL', _fmt(_grand), T.t1, T.teal, big: true),
+                                                                     ^^^
+lib/screens/all_screens.dart:2696:28: Error: The argument type 'String' can't be assigned to the parameter type 
+'TextEditingController'.
+ - 'TextEditingController' is from 'package:flutter/src/widgets/editable_text.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/editable_text.dart').
+                  _tblCell('\${i+1}', cGrey, 9),
+                           ^
+lib/screens/all_screens.dart:2696:39: Error: The argument type 'PdfColor' can't be assigned to the parameter type 
+'double'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _tblCell('\${i+1}', cGrey, 9),
+                                      ^
+lib/screens/all_screens.dart:2696:46: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+                  _tblCell('\${i+1}', cGrey, 9),
+                                             ^
+lib/screens/all_screens.dart:2696:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+ - 'Widget/*2*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+                  _tblCell('\${i+1}', cGrey, 9),
+                  ^
+lib/screens/all_screens.dart:2699:54: Error: The argument type 'String' can't be assigned to the parameter type 
+'TextEditingController'.
+ - 'TextEditingController' is from 'package:flutter/src/widgets/editable_text.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/editable_text.dart').
+                  _tblCell(item['batch']?.toString() ?? '', cGrey, 9),
+                                                     ^
+lib/screens/all_screens.dart:2699:61: Error: The argument type 'PdfColor' can't be assigned to the parameter type 
+'double'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _tblCell(item['batch']?.toString() ?? '', cGrey, 9),
+                                                            ^
+lib/screens/all_screens.dart:2699:68: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+                  _tblCell(item['batch']?.toString() ?? '', cGrey, 9),
+                                                                   ^
+lib/screens/all_screens.dart:2699:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+ - 'Widget/*2*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+                  _tblCell(item['batch']?.toString() ?? '', cGrey, 9),
+                  ^
+lib/screens/all_screens.dart:2700:28: Error: The argument type 'String' can't be assigned to the parameter type 
+'TextEditingController'.
+ - 'TextEditingController' is from 'package:flutter/src/widgets/editable_text.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/editable_text.dart').
+                  _tblCell('', cGrey, 9),
+                           ^
+lib/screens/all_screens.dart:2700:32: Error: The argument type 'PdfColor' can't be assigned to the parameter type 
+'double'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _tblCell('', cGrey, 9),
+                               ^
+lib/screens/all_screens.dart:2700:39: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+                  _tblCell('', cGrey, 9),
+                                      ^
+lib/screens/all_screens.dart:2700:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+ - 'Widget/*2*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+                  _tblCell('', cGrey, 9),
+                  ^
+lib/screens/all_screens.dart:2701:28: Error: The argument type 'String' can't be assigned to the parameter type 
+'TextEditingController'.
+ - 'TextEditingController' is from 'package:flutter/src/widgets/editable_text.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/editable_text.dart').
+                  _tblCell('\${qty.toStringAsFixed(0)} strips', cDark, 9),
+                           ^
+lib/screens/all_screens.dart:2701:65: Error: The argument type 'PdfColor' can't be assigned to the parameter type 
+'double'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _tblCell('\${qty.toStringAsFixed(0)} strips', cDark, 9),
+                                                                ^
+lib/screens/all_screens.dart:2701:72: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+                  _tblCell('\${qty.toStringAsFixed(0)} strips', cDark, 9),
+                                                                       ^
+lib/screens/all_screens.dart:2701:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+ - 'Widget/*2*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+                  _tblCell('\${qty.toStringAsFixed(0)} strips', cDark, 9),
+                  ^
+lib/screens/all_screens.dart:2702:28: Error: The argument type 'String' can't be assigned to the parameter type 
+'TextEditingController'.
+ - 'TextEditingController' is from 'package:flutter/src/widgets/editable_text.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/editable_text.dart').
+                  _tblCell('Rs.\${mrp.toStringAsFixed(2)}', cDark, 9),
+                           ^
+lib/screens/all_screens.dart:2702:61: Error: The argument type 'PdfColor' can't be assigned to the parameter type 
+'double'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _tblCell('Rs.\${mrp.toStringAsFixed(2)}', cDark, 9),
+                                                            ^
+lib/screens/all_screens.dart:2702:68: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+                  _tblCell('Rs.\${mrp.toStringAsFixed(2)}', cDark, 9),
+                                                                   ^
+lib/screens/all_screens.dart:2702:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+ - 'Widget/*2*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+                  _tblCell('Rs.\${mrp.toStringAsFixed(2)}', cDark, 9),
+                  ^
+lib/screens/all_screens.dart:2703:28: Error: The argument type 'String' can't be assigned to the parameter type 
+'TextEditingController'.
+ - 'TextEditingController' is from 'package:flutter/src/widgets/editable_text.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/editable_text.dart').
+                  _tblCell('\${gst.toStringAsFixed(0)}%', cGrey, 9),
+                           ^
+lib/screens/all_screens.dart:2703:59: Error: The argument type 'PdfColor' can't be assigned to the parameter type 
+'double'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _tblCell('\${gst.toStringAsFixed(0)}%', cGrey, 9),
+                                                          ^
+lib/screens/all_screens.dart:2703:66: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+                  _tblCell('\${gst.toStringAsFixed(0)}%', cGrey, 9),
+                                                                 ^
+lib/screens/all_screens.dart:2703:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+ - 'Widget/*2*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+                  _tblCell('\${gst.toStringAsFixed(0)}%', cGrey, 9),
+                  ^
+lib/screens/all_screens.dart:2704:28: Error: The argument type 'String' can't be assigned to the parameter type 
+'TextEditingController'.
+ - 'TextEditingController' is from 'package:flutter/src/widgets/editable_text.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/editable_text.dart').
+                  _tblCell('-Rs.\${saved.toStringAsFixed(2)}', cRed, 9),
+                           ^
+lib/screens/all_screens.dart:2704:64: Error: The argument type 'PdfColor' can't be assigned to the parameter type 
+'double'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _tblCell('-Rs.\${saved.toStringAsFixed(2)}', cRed, 9),
+                                                               ^
+lib/screens/all_screens.dart:2704:70: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+                  _tblCell('-Rs.\${saved.toStringAsFixed(2)}', cRed, 9),
+                                                                     ^
+lib/screens/all_screens.dart:2704:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+ - 'Widget/*2*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+                  _tblCell('-Rs.\${saved.toStringAsFixed(2)}', cRed, 9),
+                  ^
+lib/screens/all_screens.dart:2717:25: Error: The method '_amountInWords' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_amountInWords'.
+                pw.Text(_amountInWords(grandTotal), style: pw.TextStyle(fontSize: 10, fontWeight: pw.FontWeight.bold, 
+color: cDark)),
+                        ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2722:17: Error: The method '_totLine' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_totLine'.
+                _totLine('Base Amount (excl. GST):', 'Rs.\${baseAmt.toStringAsFixed(2)}', cGrey, cDark, false),
+                ^^^^^^^^
+lib/screens/all_screens.dart:2724:17: Error: The method '_totLine' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_totLine'.
+                _totLine('Total GST:', 'Rs.\${gstTotal.toStringAsFixed(2)}', cGrey, cDark, false),
+                ^^^^^^^^
+lib/screens/all_screens.dart:2726:17: Error: The method '_totLine' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_totLine'.
+                _totLine('Adjustment:', 'Rs.0.00', cGrey, cDark, false),
+                ^^^^^^^^
+lib/screens/all_screens.dart:2800:13: Error: The method '_InvStat' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_InvStat'.
+            _InvStat('INVOICES', '${list.length}', T.teal),
+            ^^^^^^^^
+lib/screens/all_screens.dart:2801:13: Error: The method '_InvStat' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_InvStat'.
+            _InvStat('REVENUE', _fmt(totalRev), T.orange),
+            ^^^^^^^^
+lib/screens/all_screens.dart:2802:13: Error: The method '_InvStat' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_InvStat'.
+            _InvStat('GST\nCOLLECTED', _fmt(gst), T.purple),
+            ^^^^^^^^
+lib/screens/all_screens.dart:2888:21: Error: The method '_InvAction' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_InvAction'.
+                    _InvAction(Icons.visibility_outlined, 'View', T.t3, () => _showInvoiceDetail(inv)),
+                    ^^^^^^^^^^
+lib/screens/all_screens.dart:2889:21: Error: The method '_InvAction' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_InvAction'.
+                    _InvAction(Icons.download_outlined, 'Download', T.blue, () => _downloadInvoice(inv)),
+                    ^^^^^^^^^^
+lib/screens/all_screens.dart:2890:21: Error: The method '_InvAction' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_InvAction'.
+                    _InvAction(Icons.message_rounded, 'WhatsApp', const Color(0xFF25D366), () => _whatsapp(inv)),
+                    ^^^^^^^^^^
+lib/screens/all_screens.dart:2891:21: Error: The method '_InvAction' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_InvAction'.
+                    _InvAction(Icons.print_rounded, 'Print', T.teal, () => _printInvoice(inv)),
+                    ^^^^^^^^^^
+lib/screens/all_screens.dart:2894:23: Error: The method '_InvAction' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_InvAction'.
+                      _InvAction(Icons.cancel_outlined, 'Cancel', T.red, () => _cancel(inv)),
+                      ^^^^^^^^^^
+lib/screens/all_screens.dart:2914:31: Error: The method '_InvoiceDetailSheet' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_InvoiceDetailSheet'.
+        builder: (_, ctrl) => _InvoiceDetailSheet(invoice: inv, scrollCtrl: ctrl),
+                              ^^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2921:9: Error: Not a constant expression.
+  const _InvStat(this.label, this.value, this.color);
+        ^^^^^^^^
+lib/screens/all_screens.dart:2927:47: Error: Final variable 'color' must be assigned before it can be used.
+        border: Border(top: BorderSide(color: color, width: 2.5)), boxShadow: kShadow),
+                                              ^^^^^
+lib/screens/all_screens.dart:2929:12: Error: Final variable 'label' must be assigned before it can be used.
+      Text(label, style: GoogleFonts.nunito(fontSize: 8.5, fontWeight: FontWeight.w700, color: T.t3), textAlign: 
+TextAlign.center),
+           ^^^^^
+lib/screens/all_screens.dart:2931:12: Error: Final variable 'value' must be assigned before it can be used.
+      Text(value, style: GoogleFonts.nunito(fontSize: 13, fontWeight: FontWeight.w800, color: color), overflow: 
+TextOverflow.ellipsis),
+           ^^^^^
+lib/screens/all_screens.dart:2931:95: Error: Final variable 'color' must be assigned before it can be used.
+      Text(value, style: GoogleFonts.nunito(fontSize: 13, fontWeight: FontWeight.w800, color: color), overflow: 
+TextOverflow.ellipsis),
+                                                                                          ^^^^^
+lib/screens/all_screens.dart:2938:9: Error: Not a constant expression.
+  const _InvAction(this.icon, this.label, this.color, this.onTap);
+        ^^^^^^^^^^
+lib/screens/all_screens.dart:2940:64: Error: Final variable 'onTap' must be assigned before it can be used.
+  Widget build(BuildContext context) => GestureDetector(onTap: onTap,
+                                                               ^^^^^
+lib/screens/all_screens.dart:2943:14: Error: Final variable 'icon' must be assigned before it can be used.
+        Icon(icon, size: 14, color: color), const SizedBox(width: 3),
+             ^^^^
+lib/screens/all_screens.dart:2943:37: Error: Final variable 'color' must be assigned before it can be used.
+        Icon(icon, size: 14, color: color), const SizedBox(width: 3),
+                                    ^^^^^
+lib/screens/all_screens.dart:2944:14: Error: Final variable 'label' must be assigned before it can be used.
+        Text(label, style: GoogleFonts.nunito(fontSize: 11.5, fontWeight: FontWeight.w700, color: color)),
+             ^^^^^
+lib/screens/all_screens.dart:2944:99: Error: Final variable 'color' must be assigned before it can be used.
+        Text(label, style: GoogleFonts.nunito(fontSize: 11.5, fontWeight: FontWeight.w700, color: color)),
+                                                                                          ^^^^^
+lib/screens/all_screens.dart:2952:39: Error: Expected ',' before this.
+  const _InvoiceDetailSheet({required this.invoice, required this.scrollCtrl});
+                                      ^^^^
+lib/screens/all_screens.dart:2952:62: Error: Expected ',' before this.
+  const _InvoiceDetailSheet({required this.invoice, required this.scrollCtrl});
+                                                             ^^^^
+lib/screens/all_screens.dart:2952:9: Error: Not a constant expression.
+  const _InvoiceDetailSheet({required this.invoice, required this.scrollCtrl});
+        ^^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2954:9: Error: '_InvoiceDetailSheet' isn't a type.
+  State<_InvoiceDetailSheet> createState() => _InvoiceDetailSheetState();
+        ^^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2954:47: Error: The method '_InvoiceDetailSheetState' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_InvoiceDetailSheetState'.
+  State<_InvoiceDetailSheet> createState() => _InvoiceDetailSheetState();
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2960:41: Error: Local variable '_loadItems' can't be referenced before it is declared.
+  void initState() { super.initState(); _loadItems(); }
+                                        ^^^^^^^^^^
+lib/screens/all_screens.dart:2961:16: Context: This is the declaration of the variable '_loadItems'.
+  Future<void> _loadItems() async {
+               ^^^^^^^^^^
+lib/screens/all_screens.dart:2984:11: Error: Local variable '_detRow' can't be referenced before it is declared.
+          _detRow('Patient', inv.patientName),
+          ^^^^^^^
+lib/screens/all_screens.dart:3020:10: Context: This is the declaration of the variable '_detRow'.
+  Widget _detRow(String l, String v, {Color? valColor, bool bold = false}) => Padding(
+         ^^^^^^^
+lib/screens/all_screens.dart:2985:11: Error: Local variable '_detRow' can't be referenced before it is declared.
+          _detRow('Doctor', inv.doctorName),
+          ^^^^^^^
+lib/screens/all_screens.dart:3020:10: Context: This is the declaration of the variable '_detRow'.
+  Widget _detRow(String l, String v, {Color? valColor, bool bold = false}) => Padding(
+         ^^^^^^^
+lib/screens/all_screens.dart:2986:11: Error: Local variable '_detRow' can't be referenced before it is declared.
+          _detRow('Date', inv.date),
+          ^^^^^^^
+lib/screens/all_screens.dart:3020:10: Context: This is the declaration of the variable '_detRow'.
+  Widget _detRow(String l, String v, {Color? valColor, bool bold = false}) => Padding(
+         ^^^^^^^
+lib/screens/all_screens.dart:2987:11: Error: Local variable '_detRow' can't be referenced before it is declared.
+          _detRow('Items', '${inv.itemCount}'),
+          ^^^^^^^
+lib/screens/all_screens.dart:3020:10: Context: This is the declaration of the variable '_detRow'.
+  Widget _detRow(String l, String v, {Color? valColor, bool bold = false}) => Padding(
+         ^^^^^^^
+lib/screens/all_screens.dart:2988:11: Error: Local variable '_detRow' can't be referenced before it is declared.
+          _detRow('GST', _fmt(inv.gstAmount), valColor: T.red),
+          ^^^^^^^
+lib/screens/all_screens.dart:3020:10: Context: This is the declaration of the variable '_detRow'.
+  Widget _detRow(String l, String v, {Color? valColor, bool bold = false}) => Padding(
+         ^^^^^^^
+lib/screens/all_screens.dart:2989:11: Error: Local variable '_detRow' can't be referenced before it is declared.
+          _detRow('Total', _fmt(inv.total), valColor: T.teal, bold: true),
+          ^^^^^^^
+lib/screens/all_screens.dart:3020:10: Context: This is the declaration of the variable '_detRow'.
+  Widget _detRow(String l, String v, {Color? valColor, bool bold = false}) => Padding(
+         ^^^^^^^
+lib/screens/all_screens.dart:2960:41: Error: The method '_loadItems' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_loadItems'.
+  void initState() { super.initState(); _loadItems(); }
+                                        ^^^^^^^^^^
+lib/screens/all_screens.dart:2962:57: Error: The getter 'invoice' isn't defined for the type 'SavedInvoicesScreen'.
+ - 'SavedInvoicesScreen' is from 'package:stockpharm360/screens/all_screens.dart' ('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'invoice'.
+    final data = await DbService.getInvoiceItems(widget.invoice.id);
+                                                        ^^^^^^^
+lib/screens/all_screens.dart:2967:24: Error: The getter 'invoice' isn't defined for the type 'SavedInvoicesScreen'.
+ - 'SavedInvoicesScreen' is from 'package:stockpharm360/screens/all_screens.dart' ('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'invoice'.
+    final inv = widget.invoice;
+                       ^^^^^^^
+lib/screens/all_screens.dart:2969:40: Error: The getter 'scrollCtrl' isn't defined for the type 'SavedInvoicesScreen'.
+ - 'SavedInvoicesScreen' is from 'package:stockpharm360/screens/all_screens.dart' ('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'scrollCtrl'.
+    return ListView(controller: widget.scrollCtrl, padding: const EdgeInsets.all(20), children: [
+                                       ^^^^^^^^^^
+lib/screens/all_screens.dart:2984:11: Error: The method '_detRow' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_detRow'.
+          _detRow('Patient', inv.patientName),
+          ^^^^^^^
+lib/screens/all_screens.dart:2985:11: Error: The method '_detRow' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_detRow'.
+          _detRow('Doctor', inv.doctorName),
+          ^^^^^^^
+lib/screens/all_screens.dart:2986:11: Error: The method '_detRow' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_detRow'.
+          _detRow('Date', inv.date),
+          ^^^^^^^
+lib/screens/all_screens.dart:2987:11: Error: The method '_detRow' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_detRow'.
+          _detRow('Items', '${inv.itemCount}'),
+          ^^^^^^^
+lib/screens/all_screens.dart:2988:11: Error: The method '_detRow' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_detRow'.
+          _detRow('GST', _fmt(inv.gstAmount), valColor: T.red),
+          ^^^^^^^
+lib/screens/all_screens.dart:2989:11: Error: The method '_detRow' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_detRow'.
+          _detRow('Total', _fmt(inv.total), valColor: T.teal, bold: true),
+          ^^^^^^^
+lib/screens/all_screens.dart:3033:9: Error: Not a constant expression.
+  const _ScanBtn(this.icon, this.label, this.onTap);
+        ^^^^^^^^
+lib/screens/all_screens.dart:3035:64: Error: Final variable 'onTap' must be assigned before it can be used.
+  Widget build(BuildContext context) => GestureDetector(onTap: onTap,
+                                                               ^^^^^
+lib/screens/all_screens.dart:3040:14: Error: Final variable 'icon' must be assigned before it can be used.
+        Icon(icon, size: 28, color: const Color(0xFF7C5CBF)),
+             ^^^^
+lib/screens/all_screens.dart:3042:14: Error: Final variable 'label' must be assigned before it can be used.
+        Text(label, style: GoogleFonts.nunito(fontSize: 13, fontWeight: FontWeight.w700,
+             ^^^^^
+lib/screens/all_screens.dart:3051:35: Error: Superclass has no getter named 'key'.
+  const SalesHistoryScreen({super.key});
+                                  ^^^
+lib/screens/all_screens.dart:3051:9: Error: Not a constant expression.
+  const SalesHistoryScreen({super.key});
+        ^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3053:9: Error: 'SalesHistoryScreen' isn't a type.
+  State<SalesHistoryScreen> createState() => _SalesHistoryScreenState();
+        ^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3053:46: Error: The method '_SalesHistoryScreenState' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_SalesHistoryScreenState'.
+  State<SalesHistoryScreen> createState() => _SalesHistoryScreenState();
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3062:41: Error: Local variable '_load' can't be referenced before it is declared.
+  void initState() { super.initState(); _load(); }
+                                        ^^^^^
+lib/screens/all_screens.dart:3064:16: Context: This is the declaration of the variable '_load'.
+  Future<void> _load() async {
+               ^^^^^
+lib/screens/all_screens.dart:3094:13: Error: The method '_SaleStat' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_SaleStat'.
+            _SaleStat('REVENUE', _fmt(revenue), T.teal),
+            ^^^^^^^^^
+lib/screens/all_screens.dart:3095:13: Error: The method '_SaleStat' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_SaleStat'.
+            _SaleStat('GST', _fmt(gst), T.blue),
+            ^^^^^^^^^
+lib/screens/all_screens.dart:3096:13: Error: The method '_SaleStat' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_SaleStat'.
+            _SaleStat('INVOICES', '${_invoices.length}', T.orange),
+            ^^^^^^^^^
+lib/screens/all_screens.dart:3097:13: Error: The method '_SaleStat' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_SaleStat'.
+            _SaleStat('AVG', _fmt(avg), T.purple),
+            ^^^^^^^^^
+lib/screens/all_screens.dart:3162:9: Error: Not a constant expression.
+  const _SaleStat(this.label, this.value, this.color);
+        ^^^^^^^^^
+lib/screens/all_screens.dart:3168:47: Error: Final variable 'color' must be assigned before it can be used.
+        border: Border(top: BorderSide(color: color, width: 2.5)), boxShadow: kShadow),
+                                              ^^^^^
+lib/screens/all_screens.dart:3170:12: Error: Final variable 'label' must be assigned before it can be used.
+      Text(label, style: GoogleFonts.nunito(fontSize: 8, fontWeight: FontWeight.w700, color: T.t3), textAlign: 
+TextAlign.center, maxLines: 2),
+           ^^^^^
+lib/screens/all_screens.dart:3171:12: Error: Final variable 'value' must be assigned before it can be used.
+      Text(value, style: GoogleFonts.nunito(fontSize: 13, fontWeight: FontWeight.w800, color: T.t1), overflow: 
+TextOverflow.ellipsis),
+           ^^^^^
+lib/screens/all_screens.dart:3180:35: Error: Superclass has no getter named 'key'.
+  const CreditLedgerScreen({super.key});
+                                  ^^^
+lib/screens/all_screens.dart:3180:9: Error: Not a constant expression.
+  const CreditLedgerScreen({super.key});
+        ^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3182:9: Error: 'CreditLedgerScreen' isn't a type.
+  State<CreditLedgerScreen> createState() => _CreditLedgerScreenState();
+        ^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3182:46: Error: The method '_CreditLedgerScreenState' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_CreditLedgerScreenState'.
+  State<CreditLedgerScreen> createState() => _CreditLedgerScreenState();
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3190:41: Error: Local variable '_load' can't be referenced before it is declared.
+  void initState() { super.initState(); _load(); }
+                                        ^^^^^
+lib/screens/all_screens.dart:3192:16: Context: This is the declaration of the variable '_load'.
+  Future<void> _load() async {
+               ^^^^^
+lib/screens/all_screens.dart:3313:15: Error: The method '_StatChip' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_StatChip'.
+              _StatChip('Total Credit', _fmt(e.amount), T.orange),
+              ^^^^^^^^^
+lib/screens/all_screens.dart:3315:15: Error: The method '_StatChip' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_StatChip'.
+              _StatChip('Total Paid', _fmt(e.paid), T.greenD),
+              ^^^^^^^^^
+lib/screens/all_screens.dart:3317:15: Error: The method '_StatChip' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_StatChip'.
+              _StatChip('Outstanding', _fmt(e.balance), e.balance > 0 ? T.red : T.greenD),
+              ^^^^^^^^^
+lib/screens/all_screens.dart:3322:13: Error: The method '_TxnRow' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_TxnRow'.
+            _TxnRow(
+            ^^^^^^^
+lib/screens/all_screens.dart:3331:15: Error: The method '_TxnRow' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_TxnRow'.
+              _TxnRow(
+              ^^^^^^^
+lib/screens/all_screens.dart:3378:13: Error: The method '_CLStat' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_CLStat'.
+            _CLStat('CUSTOMERS', '${_entries.length}', T.blue),
+            ^^^^^^^
+lib/screens/all_screens.dart:3379:13: Error: The method '_CLStat' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_CLStat'.
+            _CLStat('INVOICED', _fmt(totalInvoiced), T.orange),
+            ^^^^^^^
+lib/screens/all_screens.dart:3380:13: Error: The method '_CLStat' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_CLStat'.
+            _CLStat('COLLECTED', _fmt(totalCollected), T.greenD),
+            ^^^^^^^
+lib/screens/all_screens.dart:3381:13: Error: The method '_CLStat' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_CLStat'.
+            _CLStat('OUTSTANDING', _fmt(totalDue), T.red),
+            ^^^^^^^
+lib/screens/all_screens.dart:3454:9: Error: Not a constant expression.
+  const _CLStat(this.label, this.value, this.color);
+        ^^^^^^^
+lib/screens/all_screens.dart:3460:47: Error: Final variable 'color' must be assigned before it can be used.
+        border: Border(top: BorderSide(color: color, width: 2.5)), boxShadow: kShadow),
+                                              ^^^^^
+lib/screens/all_screens.dart:3462:12: Error: Final variable 'label' must be assigned before it can be used.
+      Text(label, style: GoogleFonts.nunito(fontSize: 8.5, fontWeight: FontWeight.w700, color: T.t3), textAlign: 
+TextAlign.center, maxLines: 2),
+           ^^^^^
+lib/screens/all_screens.dart:3463:12: Error: Final variable 'value' must be assigned before it can be used.
+      Text(value, style: GoogleFonts.nunito(fontSize: 13, fontWeight: FontWeight.w800, color: color), overflow: 
+TextOverflow.ellipsis),
+           ^^^^^
+lib/screens/all_screens.dart:3463:95: Error: Final variable 'color' must be assigned before it can be used.
+      Text(value, style: GoogleFonts.nunito(fontSize: 13, fontWeight: FontWeight.w800, color: color), overflow: 
+TextOverflow.ellipsis),
+                                                                                          ^^^^^
+lib/screens/all_screens.dart:3474:9: Error: Not a constant expression.
+  const _StatChip(this.label, this.value, this.color);
+        ^^^^^^^^^
+lib/screens/all_screens.dart:3479:47: Error: Final variable 'color' must be assigned before it can be used.
+        border: Border(top: BorderSide(color: color, width: 2)), boxShadow: kShadow),
+                                              ^^^^^
+lib/screens/all_screens.dart:3481:12: Error: Final variable 'label' must be assigned before it can be used.
+      Text(label, style: GoogleFonts.nunito(fontSize: 9, color: T.t3, fontWeight: FontWeight.w700), textAlign: 
+TextAlign.center),
+           ^^^^^
+lib/screens/all_screens.dart:3482:12: Error: Final variable 'value' must be assigned before it can be used.
+      Text(value, style: GoogleFonts.nunito(fontSize: 12, fontWeight: FontWeight.w800, color: color), overflow: 
+TextOverflow.ellipsis),
+           ^^^^^
+lib/screens/all_screens.dart:3482:95: Error: Final variable 'color' must be assigned before it can be used.
+      Text(value, style: GoogleFonts.nunito(fontSize: 12, fontWeight: FontWeight.w800, color: color), overflow: 
+TextOverflow.ellipsis),
+                                                                                          ^^^^^
+lib/screens/all_screens.dart:3490:27: Error: Expected ',' before this.
+  const _TxnRow({required this.icon, required this.iconColor, required this.title,
+                          ^^^^
+lib/screens/all_screens.dart:3490:47: Error: Expected ',' before this.
+  const _TxnRow({required this.icon, required this.iconColor, required this.title,
+                                              ^^^^
+lib/screens/all_screens.dart:3490:72: Error: Expected ',' before this.
+  const _TxnRow({required this.icon, required this.iconColor, required this.title,
+                                                                       ^^^^
+lib/screens/all_screens.dart:3491:14: Error: Expected ',' before this.
+    required this.subtitle, required this.date, required this.amount, required this.amtColor});
+             ^^^^
+lib/screens/all_screens.dart:3491:38: Error: Expected ',' before this.
+    required this.subtitle, required this.date, required this.amount, required this.amtColor});
+                                     ^^^^
+lib/screens/all_screens.dart:3491:58: Error: Expected ',' before this.
+    required this.subtitle, required this.date, required this.amount, required this.amtColor});
+                                                         ^^^^
+lib/screens/all_screens.dart:3491:80: Error: Expected ',' before this.
+    required this.subtitle, required this.date, required this.amount, required this.amtColor});
+                                                                               ^^^^
+lib/screens/all_screens.dart:3490:9: Error: Not a constant expression.
+  const _TxnRow({required this.icon, required this.iconColor, required this.title,
+        ^^^^^^^
+lib/screens/all_screens.dart:3500:18: Error: Final variable 'iconColor' must be assigned before it can be used.
+          color: iconColor.withOpacity(.1), borderRadius: BorderRadius.circular(10)),
+                 ^^^^^^^^^
+lib/screens/all_screens.dart:3501:21: Error: Final variable 'icon' must be assigned before it can be used.
+        child: Icon(icon, size: 18, color: iconColor)),
+                    ^^^^
+lib/screens/all_screens.dart:3501:44: Error: Final variable 'iconColor' must be assigned before it can be used.
+        child: Icon(icon, size: 18, color: iconColor)),
+                                           ^^^^^^^^^
+lib/screens/all_screens.dart:3504:14: Error: Final variable 'title' must be assigned before it can be used.
+        Text(title, style: GoogleFonts.nunito(fontSize: 13, fontWeight: FontWeight.w700, color: T.t1)),
+             ^^^^^
+lib/screens/all_screens.dart:3505:14: Error: Final variable 'subtitle' must be assigned before it can be used.
+        Text(subtitle, style: GoogleFonts.nunito(fontSize: 11, color: T.t3)),
+             ^^^^^^^^
+lib/screens/all_screens.dart:3506:14: Error: Final variable 'date' must be assigned before it can be used.
+        Text(date, style: GoogleFonts.nunito(fontSize: 10, color: T.t4)),
+             ^^^^
+lib/screens/all_screens.dart:3508:12: Error: Final variable 'amount' must be assigned before it can be used.
+      Text(amount, style: GoogleFonts.nunito(fontSize: 14, fontWeight: FontWeight.w800, color: amtColor)),
+           ^^^^^^
+lib/screens/all_screens.dart:3508:96: Error: Final variable 'amtColor' must be assigned before it can be used.
+      Text(amount, style: GoogleFonts.nunito(fontSize: 14, fontWeight: FontWeight.w800, color: amtColor)),
+                                                                                          ^^^^^^^^
+lib/screens/all_screens.dart:3514:37: Error: Superclass has no getter named 'key'.
+  const PurchaseLedgerScreen({super.key});
+                                    ^^^
+lib/screens/all_screens.dart:3514:9: Error: Not a constant expression.
+  const PurchaseLedgerScreen({super.key});
+        ^^^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3516:9: Error: 'PurchaseLedgerScreen' isn't a type.
+  State<PurchaseLedgerScreen> createState() => _PurchaseLedgerScreenState();
+        ^^^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3516:48: Error: The method '_PurchaseLedgerScreenState' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_PurchaseLedgerScreenState'.
+  State<PurchaseLedgerScreen> createState() => _PurchaseLedgerScreenState();
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3530:41: Error: Local variable '_loadAll' can't be referenced before it is declared.
+  void initState() { super.initState(); _loadAll(); }
+                                        ^^^^^^^^
+lib/screens/all_screens.dart:3532:16: Context: This is the declaration of the variable '_loadAll'.
+  Future<void> _loadAll() async {
+               ^^^^^^^^
+lib/screens/all_screens.dart:3537:13: Error: Local variable '_pullPurchaseItems' can't be referenced before it is 
+declared.
+      await _pullPurchaseItems();
+            ^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3542:16: Context: This is the declaration of the variable '_pullPurchaseItems'.
+  Future<void> _pullPurchaseItems() async {
+               ^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3783:14: Error: Local variable '_buildResultCards' can't be referenced before it is 
+declared.
+          ..._buildResultCards(),
+             ^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3788:16: Context: This is the declaration of the variable '_buildResultCards'.
+  List<Widget> _buildResultCards() {
+               ^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3799:33: Error: Local variable '_batchCard' can't be referenced before it is declared.
+          ...e.value.map((r) => _batchCard(r)),
+                                ^^^^^^^^^^
+lib/screens/all_screens.dart:3807:10: Context: This is the declaration of the variable '_batchCard'.
+  Widget _batchCard(PurchaseItemDetail r) => Container(
+         ^^^^^^^^^^
+lib/screens/all_screens.dart:3803:34: Error: Local variable '_batchCard' can't be referenced before it is declared.
+      return _results.map((r) => _batchCard(r)).toList();
+                                 ^^^^^^^^^^
+lib/screens/all_screens.dart:3807:10: Context: This is the declaration of the variable '_batchCard'.
+  Widget _batchCard(PurchaseItemDetail r) => Container(
+         ^^^^^^^^^^
+lib/screens/all_screens.dart:3530:41: Error: The method '_loadAll' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_loadAll'.
+  void initState() { super.initState(); _loadAll(); }
+                                        ^^^^^^^^
+lib/screens/all_screens.dart:3537:13: Error: The method '_pullPurchaseItems' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_pullPurchaseItems'.
+      await _pullPurchaseItems();
+            ^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3745:68: Error: The getter '_loadAll' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing getter, or defining a getter or field named '_loadAll'.
+        Expanded(child: RefreshIndicator(color: T.teal, onRefresh: _loadAll,
+                                                                   ^^^^^^^^
+lib/screens/all_screens.dart:3783:14: Error: The method '_buildResultCards' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_buildResultCards'.
+          ..._buildResultCards(),
+             ^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3799:33: Error: The method '_batchCard' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_batchCard'.
+          ...e.value.map((r) => _batchCard(r)),
+                                ^^^^^^^^^^
+lib/screens/all_screens.dart:3803:34: Error: The method '_batchCard' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_batchCard'.
+      return _results.map((r) => _batchCard(r)).toList();
+                                 ^^^^^^^^^^
+lib/screens/all_screens.dart:3803:49: Error: A value of type 'List<dynamic>' can't be returned from a function with 
+return type 'List<Widget>'.
+ - 'List' is from 'dart:core'.
+ - 'Widget' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+      return _results.map((r) => _batchCard(r)).toList();
+                                                ^
+lib/screens/all_screens.dart:3836:33: Error: Superclass has no getter named 'key'.
+  const ProfitLossScreen({super.key});
+                                ^^^
+lib/screens/all_screens.dart:3836:9: Error: Not a constant expression.
+  const ProfitLossScreen({super.key});
+        ^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3838:9: Error: 'ProfitLossScreen' isn't a type.
+  State<ProfitLossScreen> createState() => _ProfitLossScreenState();
+        ^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3838:44: Error: The method '_ProfitLossScreenState' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_ProfitLossScreenState'.
+  State<ProfitLossScreen> createState() => _ProfitLossScreenState();
+                                           ^^^^^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3848:41: Error: Local variable '_load' can't be referenced before it is declared.
+  void initState() { super.initState(); _load(); }
+                                        ^^^^^
+lib/screens/all_screens.dart:3850:16: Context: This is the declaration of the variable '_load'.
+  Future<void> _load() async {
+               ^^^^^
+lib/screens/all_screens.dart:3897:15: Error: The method '_PLCard' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_PLCard'.
+              _PLCard('REVENUE', _fmt(_pl!['revenue'] ?? 0), T.cardBorderGreen),
+              ^^^^^^^
+lib/screens/all_screens.dart:3898:15: Error: The method '_PLCard' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_PLCard'.
+              _PLCard('PURCHASE COST', _fmt(_pl!['purchase'] ?? 0), T.cardBorderRed),
+              ^^^^^^^
+lib/screens/all_screens.dart:3899:15: Error: The method '_PLCard' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_PLCard'.
+              _PLCard('GROSS PROFIT', _fmt(_pl!['gross'] ?? 0),
+              ^^^^^^^
+lib/screens/all_screens.dart:3901:15: Error: The method '_PLCard' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_PLCard'.
+              _PLCard('GST COLLECTED', _fmt(_pl!['gst'] ?? 0), T.cardBorderBlue),
+              ^^^^^^^
+lib/screens/all_screens.dart:3902:15: Error: The method '_PLCard' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_PLCard'.
+              _PLCard('NET PROFIT', _fmt(_pl!['net'] ?? 0),
+              ^^^^^^^
+lib/screens/all_screens.dart:3904:15: Error: The method '_PLCard' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_PLCard'.
+              _PLCard('MARGIN', '${((_pl!['revenue'] ?? 1) == 0 ? 0 : ((_pl!['gross'] ?? 0) / (_pl!['revenue'] ?? 1)) 
+* 100).toStringAsFixed(1)}%', T.cardBorderOrange),
+              ^^^^^^^
+lib/screens/all_screens.dart:3913:9: Error: Not a constant expression.
+  const _PLCard(this.label, this.value, this.border);
+        ^^^^^^^
+lib/screens/all_screens.dart:3918:45: Error: Final variable 'border' must be assigned before it can be used.
+      border: Border(top: BorderSide(color: border, width: 2.5), right: const BorderSide(color: T.border), bottom: 
+const BorderSide(color: T.border), left: const BorderSide(color: T.border)),
+                                            ^^^^^^
+lib/screens/all_screens.dart:3921:12: Error: Final variable 'label' must be assigned before it can be used.
+      Text(label, style: GoogleFonts.nunito(fontSize: 9.5, fontWeight: FontWeight.w700, color: T.t3, letterSpacing: 
+.3)),
+           ^^^^^
+lib/screens/all_screens.dart:3923:12: Error: Final variable 'value' must be assigned before it can be used.
+      Text(value, style: GoogleFonts.nunito(fontSize: 20, fontWeight: FontWeight.w800, color: T.t1)),
+           ^^^^^
+lib/screens/all_screens.dart:3932:35: Error: Superclass has no getter named 'key'.
+  const DistributorsScreen({super.key});
+                                  ^^^
+lib/screens/all_screens.dart:3932:9: Error: Not a constant expression.
+  const DistributorsScreen({super.key});
+        ^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3934:9: Error: 'DistributorsScreen' isn't a type.
+  State<DistributorsScreen> createState() => _DistributorsScreenState();
+        ^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3934:46: Error: The method '_DistributorsScreenState' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_DistributorsScreenState'.
+  State<DistributorsScreen> createState() => _DistributorsScreenState();
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:3943:41: Error: Local variable '_load' can't be referenced before it is declared.
+  void initState() { super.initState(); _load(); }
+                                        ^^^^^
+lib/screens/all_screens.dart:3945:16: Context: This is the declaration of the variable '_load'.
+  Future<void> _load() async {
+               ^^^^^
+lib/screens/all_screens.dart:4070:34: Error: Superclass has no getter named 'key'.
+  const ShopProfileScreen({super.key});
+                                 ^^^
+lib/screens/all_screens.dart:4070:9: Error: Not a constant expression.
+  const ShopProfileScreen({super.key});
+        ^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:4072:9: Error: 'ShopProfileScreen' isn't a type.
+  State<ShopProfileScreen> createState() => _ShopProfileScreenState();
+        ^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:4072:45: Error: The method '_ShopProfileScreenState' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_ShopProfileScreenState'.
+  State<ShopProfileScreen> createState() => _ShopProfileScreenState();
+                                            ^^^^^^^^^^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:4090:41: Error: Local variable '_load' can't be referenced before it is declared.
+  void initState() { super.initState(); _load(); }
+                                        ^^^^^
+lib/screens/all_screens.dart:4092:16: Context: This is the declaration of the variable '_load'.
+  Future<void> _load() async {
+               ^^^^^
+lib/screens/all_screens.dart:4268:11: Error: Local variable '_profileRow' can't be referenced before it is declared.
+          _profileRow(Icons.person_outline_rounded, 'OWNER', _ownerC, 'Owner / Manager name'),
+          ^^^^^^^^^^^
+lib/screens/all_screens.dart:4317:10: Context: This is the declaration of the variable '_profileRow'.
+  Widget _profileRow(IconData icon, String label, TextEditingController ctrl,
+         ^^^^^^^^^^^
+lib/screens/all_screens.dart:4269:11: Error: Local variable '_profileRow' can't be referenced before it is declared.
+          _profileRow(Icons.email_outlined, 'EMAIL', _emailC, 'Email address', editable: false),
+          ^^^^^^^^^^^
+lib/screens/all_screens.dart:4317:10: Context: This is the declaration of the variable '_profileRow'.
+  Widget _profileRow(IconData icon, String label, TextEditingController ctrl,
+         ^^^^^^^^^^^
+lib/screens/all_screens.dart:4270:11: Error: Local variable '_profileRow' can't be referenced before it is declared.
+          _profileRow(Icons.phone_outlined, 'PHONE', _phoneC, 'Phone number'),
+          ^^^^^^^^^^^
+lib/screens/all_screens.dart:4317:10: Context: This is the declaration of the variable '_profileRow'.
+  Widget _profileRow(IconData icon, String label, TextEditingController ctrl,
+         ^^^^^^^^^^^
+lib/screens/all_screens.dart:4271:11: Error: Local variable '_profileRow' can't be referenced before it is declared.
+          _profileRow(Icons.location_on_outlined, 'ADDRESS', _addressC, 'Full address'),
+          ^^^^^^^^^^^
+lib/screens/all_screens.dart:4317:10: Context: This is the declaration of the variable '_profileRow'.
+  Widget _profileRow(IconData icon, String label, TextEditingController ctrl,
+         ^^^^^^^^^^^
+lib/screens/all_screens.dart:4272:11: Error: Local variable '_profileRow' can't be referenced before it is declared.
+          _profileRow(Icons.receipt_outlined, 'GST NUMBER', _gstC, 'GST number'),
+          ^^^^^^^^^^^
+lib/screens/all_screens.dart:4317:10: Context: This is the declaration of the variable '_profileRow'.
+  Widget _profileRow(IconData icon, String label, TextEditingController ctrl,
+         ^^^^^^^^^^^
+lib/screens/all_screens.dart:4273:11: Error: Local variable '_profileRow' can't be referenced before it is declared.
+          _profileRow(Icons.assignment_outlined, 'DRUG LICENSE', _licenseC, 'DL number', isLast: false),
+          ^^^^^^^^^^^
+lib/screens/all_screens.dart:4317:10: Context: This is the declaration of the variable '_profileRow'.
+  Widget _profileRow(IconData icon, String label, TextEditingController ctrl,
+         ^^^^^^^^^^^
+lib/screens/all_screens.dart:4268:11: Error: The method '_profileRow' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_profileRow'.
+          _profileRow(Icons.person_outline_rounded, 'OWNER', _ownerC, 'Owner / Manager name'),
+          ^^^^^^^^^^^
+lib/screens/all_screens.dart:4269:11: Error: The method '_profileRow' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_profileRow'.
+          _profileRow(Icons.email_outlined, 'EMAIL', _emailC, 'Email address', editable: false),
+          ^^^^^^^^^^^
+lib/screens/all_screens.dart:4270:11: Error: The method '_profileRow' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_profileRow'.
+          _profileRow(Icons.phone_outlined, 'PHONE', _phoneC, 'Phone number'),
+          ^^^^^^^^^^^
+lib/screens/all_screens.dart:4271:11: Error: The method '_profileRow' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_profileRow'.
+          _profileRow(Icons.location_on_outlined, 'ADDRESS', _addressC, 'Full address'),
+          ^^^^^^^^^^^
+lib/screens/all_screens.dart:4272:11: Error: The method '_profileRow' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_profileRow'.
+          _profileRow(Icons.receipt_outlined, 'GST NUMBER', _gstC, 'GST number'),
+          ^^^^^^^^^^^
+lib/screens/all_screens.dart:4273:11: Error: The method '_profileRow' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_profileRow'.
+          _profileRow(Icons.assignment_outlined, 'DRUG LICENSE', _licenseC, 'DL number', isLast: false),
+          ^^^^^^^^^^^
+lib/screens/payment_screen.dart:94:22: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+        amount:      _total,
+                     ^
+lib/screens/license_upload_screen.dart:347:35: Error: Not a constant expression.
+            builder: (_) => const PaymentScreen(initialPlan: 'pro'))),
+                                  ^^^^^^^^^^^^^
+lib/services/printer_service.dart:33:54: Error: No named parameter with the name 'macPaddress'.
+      final ok = await PrintBluetoothThermal.connect(macPaddress: dev.macAdress);
+                                                     ^^^^^^^^^^^
+/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/print_bluetooth_thermal-1.1.9/lib/print_bluetooth_thermal.dart:8
+7:23: Context: Found this candidate, but the arguments don't match.
+  static Future<bool> connect({required String macPrinterAddress}) async {
+                      ^^^^^^^
+Target kernel_snapshot_program failed: Exception
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileFlutterBuildRelease'.
+> Process 'command 'C:\flutter\bin\flutter.bat'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 43s
+Running Gradle task 'assembleRelease'...                           44.0s
+Gradle task assembleRelease failed with exit code 1

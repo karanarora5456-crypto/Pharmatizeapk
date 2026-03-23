@@ -1,0 +1,71 @@
+name: stockpharm360
+description: StockPharm360 - Pharmacy Management
+publish_to: 'none'
+version: 2.2.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Supabase
+  supabase_flutter: ^2.3.0
+
+  # UI & Fonts
+  google_fonts: ^6.1.0
+  fl_chart: ^0.67.0
+  cupertino_icons: ^1.0.6
+  flutter_animate: ^4.3.0
+
+  # Utils
+  intl: ^0.19.0
+  uuid: ^4.3.3
+  http: ^1.1.2
+
+  # Files & Sharing
+  url_launcher: ^6.2.4
+  image_picker: ^1.0.7
+  path_provider: ^2.1.2
+  share_plus: ^7.2.2
+
+  # PDF
+  pdf: ^3.10.7
+  printing: ^5.12.0
+
+  # Offline-first
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  connectivity_plus: ^6.0.3
+
+  # Bluetooth thermal printing
+  print_bluetooth_thermal: ^1.0.5
+  permission_handler: ^11.3.1
+
+  # Auth persistence
+  shared_preferences: ^2.2.3
+
+  # Payments & crypto
+  razorpay_flutter: ^1.3.6
+  crypto: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/app_icon.png

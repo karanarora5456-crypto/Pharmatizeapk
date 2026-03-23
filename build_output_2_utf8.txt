@@ -1,0 +1,331 @@
+﻿Resolving dependencies...
+Downloading packages...
+  app_links 6.4.1 (7.0.0 available)
+  connectivity_plus 6.1.5 (7.0.0 available)
+  fl_chart 0.67.0 (1.2.0 available)
+  flutter_launcher_icons 0.13.1 (0.14.4 available)
+  flutter_lints 3.0.2 (6.0.0 available)
+  google_fonts 6.3.3 (8.0.2 available)
+  intl 0.19.0 (0.20.2 available)
+  lints 3.0.0 (6.1.0 available)
+  meta 1.17.0 (1.18.2 available)
+  mime 1.0.6 (2.0.0 available)
+  native_toolchain_c 0.17.5 (0.17.6 available)
+  permission_handler 11.4.0 (12.0.1 available)
+  permission_handler_android 12.1.0 (13.0.1 available)
+  share_plus 7.2.2 (12.0.1 available)
+  share_plus_platform_interface 3.4.0 (6.1.0 available)
+  test_api 0.7.10 (0.7.11 available)
+  vector_math 2.2.0 (2.3.0 available)
+  win32 5.15.0 (6.0.0 available)
+Got dependencies!
+18 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Running Gradle task 'assembleRelease'...                        
+flutter : lib/screens/all_screens.dart:4335:1: Error: Expected a declaration, but got '}'.
+At line:1 char:1
++ flutter build apk --release > build_output_2.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (lib/screens/all...n, but got '}'.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+}
+^
+lib/screens/all_screens.dart:2032:10: Error: '_amountInWords' is already declared in this scope.
+  String _amountInWords(double amount) {
+         ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:1991:8: Context: Previous declaration of '_amountInWords'.
+String _amountInWords(double amount) {
+       ^^^^^^^^^^^^^^
+lib/services/subscription_service.dart:169:38: Error: The operator '+' isn't defined for the type 'FutureOr<int>'.
+Try correcting the operator to an existing operator, or defining a '+' operator.
+    return packs.fold(0, (s, p) => s + p.remaining);
+                                     ^
+lib/screens/all_screens.dart:1125:8: Error: Expected ';' after this.
+      ]),
+       ^
+lib/screens/all_screens.dart:1125:9: Error: Expected an identifier, but got ','.
+Try inserting an identifier before ','.
+      ]),
+        ^
+lib/screens/all_screens.dart:1125:9: Error: Unexpected token ';'.
+      ]),
+        ^
+lib/screens/all_screens.dart:1126:5: Error: Expected an identifier, but got ')'.
+Try inserting an identifier before ')'.
+    );
+    ^
+lib/screens/all_screens.dart:1125:9: Error: Expected ';' after this.
+      ]),
+        ^
+lib/screens/all_screens.dart:1126:5: Error: Unexpected token ';'.
+    );
+    ^
+lib/screens/all_screens.dart:2150:70: Error: The argument type 'Color' can't be assigned to the parameter type 
+'PdfColor'.
+ - 'Color' is from 'dart:ui'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _totRow('SUBTOTAL', _fmt(_subtotal - _totalGst), T.t3, T.t1),
+                                                                     ^
+lib/screens/all_screens.dart:2150:76: Error: The argument type 'Color' can't be assigned to the parameter type 
+'PdfColor'.
+ - 'Color' is from 'dart:ui'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _totRow('SUBTOTAL', _fmt(_subtotal - _totalGst), T.t3, T.t1),
+                                                                           ^
+lib/screens/all_screens.dart:2150:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+ - 'Widget/*2*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+                  _totRow('SUBTOTAL', _fmt(_subtotal - _totalGst), T.t3, T.t1),
+                  ^
+lib/screens/all_screens.dart:2151:53: Error: The argument type 'Color' can't be assigned to the parameter type 
+'PdfColor'.
+ - 'Color' is from 'dart:ui'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _totRow('GST', _fmt(_totalGst), T.t3, T.red),
+                                                    ^
+lib/screens/all_screens.dart:2151:59: Error: The argument type 'Color' can't be assigned to the parameter type 
+'PdfColor'.
+ - 'Color' is from 'dart:ui'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _totRow('GST', _fmt(_totalGst), T.t3, T.red),
+                                                          ^
+lib/screens/all_screens.dart:2151:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+ - 'Widget/*2*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+                  _totRow('GST', _fmt(_totalGst), T.t3, T.red),
+                  ^
+lib/screens/all_screens.dart:2152:70: Error: No named parameter with the name 'big'.
+                  _totRow('GRAND TOTAL', _fmt(_grand), T.t1, T.teal, big: true),
+                                                                     ^^^
+lib/screens/all_screens.dart:2696:28: Error: The argument type 'String' can't be assigned to the parameter type 
+'TextEditingController'.
+ - 'TextEditingController' is from 'package:flutter/src/widgets/editable_text.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/editable_text.dart').
+                  _tblCell('\${i+1}', cGrey, 9),
+                           ^
+lib/screens/all_screens.dart:2696:39: Error: The argument type 'PdfColor' can't be assigned to the parameter type 
+'double'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _tblCell('\${i+1}', cGrey, 9),
+                                      ^
+lib/screens/all_screens.dart:2696:46: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+                  _tblCell('\${i+1}', cGrey, 9),
+                                             ^
+lib/screens/all_screens.dart:2696:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+ - 'Widget/*2*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+                  _tblCell('\${i+1}', cGrey, 9),
+                  ^
+lib/screens/all_screens.dart:2699:54: Error: The argument type 'String' can't be assigned to the parameter type 
+'TextEditingController'.
+ - 'TextEditingController' is from 'package:flutter/src/widgets/editable_text.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/editable_text.dart').
+                  _tblCell(item['batch']?.toString() ?? '', cGrey, 9),
+                                                     ^
+lib/screens/all_screens.dart:2699:61: Error: The argument type 'PdfColor' can't be assigned to the parameter type 
+'double'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _tblCell(item['batch']?.toString() ?? '', cGrey, 9),
+                                                            ^
+lib/screens/all_screens.dart:2699:68: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+                  _tblCell(item['batch']?.toString() ?? '', cGrey, 9),
+                                                                   ^
+lib/screens/all_screens.dart:2699:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+ - 'Widget/*2*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+                  _tblCell(item['batch']?.toString() ?? '', cGrey, 9),
+                  ^
+lib/screens/all_screens.dart:2700:28: Error: The argument type 'String' can't be assigned to the parameter type 
+'TextEditingController'.
+ - 'TextEditingController' is from 'package:flutter/src/widgets/editable_text.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/editable_text.dart').
+                  _tblCell('', cGrey, 9),
+                           ^
+lib/screens/all_screens.dart:2700:32: Error: The argument type 'PdfColor' can't be assigned to the parameter type 
+'double'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _tblCell('', cGrey, 9),
+                               ^
+lib/screens/all_screens.dart:2700:39: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+                  _tblCell('', cGrey, 9),
+                                      ^
+lib/screens/all_screens.dart:2700:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+ - 'Widget/*2*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+                  _tblCell('', cGrey, 9),
+                  ^
+lib/screens/all_screens.dart:2701:28: Error: The argument type 'String' can't be assigned to the parameter type 
+'TextEditingController'.
+ - 'TextEditingController' is from 'package:flutter/src/widgets/editable_text.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/editable_text.dart').
+                  _tblCell('\${qty.toStringAsFixed(0)} strips', cDark, 9),
+                           ^
+lib/screens/all_screens.dart:2701:65: Error: The argument type 'PdfColor' can't be assigned to the parameter type 
+'double'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _tblCell('\${qty.toStringAsFixed(0)} strips', cDark, 9),
+                                                                ^
+lib/screens/all_screens.dart:2701:72: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+                  _tblCell('\${qty.toStringAsFixed(0)} strips', cDark, 9),
+                                                                       ^
+lib/screens/all_screens.dart:2701:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+ - 'Widget/*2*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+                  _tblCell('\${qty.toStringAsFixed(0)} strips', cDark, 9),
+                  ^
+lib/screens/all_screens.dart:2702:28: Error: The argument type 'String' can't be assigned to the parameter type 
+'TextEditingController'.
+ - 'TextEditingController' is from 'package:flutter/src/widgets/editable_text.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/editable_text.dart').
+                  _tblCell('Rs.\${mrp.toStringAsFixed(2)}', cDark, 9),
+                           ^
+lib/screens/all_screens.dart:2702:61: Error: The argument type 'PdfColor' can't be assigned to the parameter type 
+'double'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _tblCell('Rs.\${mrp.toStringAsFixed(2)}', cDark, 9),
+                                                            ^
+lib/screens/all_screens.dart:2702:68: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+                  _tblCell('Rs.\${mrp.toStringAsFixed(2)}', cDark, 9),
+                                                                   ^
+lib/screens/all_screens.dart:2702:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+ - 'Widget/*2*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+                  _tblCell('Rs.\${mrp.toStringAsFixed(2)}', cDark, 9),
+                  ^
+lib/screens/all_screens.dart:2703:28: Error: The argument type 'String' can't be assigned to the parameter type 
+'TextEditingController'.
+ - 'TextEditingController' is from 'package:flutter/src/widgets/editable_text.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/editable_text.dart').
+                  _tblCell('\${gst.toStringAsFixed(0)}%', cGrey, 9),
+                           ^
+lib/screens/all_screens.dart:2703:59: Error: The argument type 'PdfColor' can't be assigned to the parameter type 
+'double'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _tblCell('\${gst.toStringAsFixed(0)}%', cGrey, 9),
+                                                          ^
+lib/screens/all_screens.dart:2703:66: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+                  _tblCell('\${gst.toStringAsFixed(0)}%', cGrey, 9),
+                                                                 ^
+lib/screens/all_screens.dart:2703:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+ - 'Widget/*2*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+                  _tblCell('\${gst.toStringAsFixed(0)}%', cGrey, 9),
+                  ^
+lib/screens/all_screens.dart:2704:28: Error: The argument type 'String' can't be assigned to the parameter type 
+'TextEditingController'.
+ - 'TextEditingController' is from 'package:flutter/src/widgets/editable_text.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/editable_text.dart').
+                  _tblCell('-Rs.\${saved.toStringAsFixed(2)}', cRed, 9),
+                           ^
+lib/screens/all_screens.dart:2704:64: Error: The argument type 'PdfColor' can't be assigned to the parameter type 
+'double'.
+ - 'PdfColor' is from 'package:pdf/src/pdf/color.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/pdf/color.dart').
+                  _tblCell('-Rs.\${saved.toStringAsFixed(2)}', cRed, 9),
+                                                               ^
+lib/screens/all_screens.dart:2704:70: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+                  _tblCell('-Rs.\${saved.toStringAsFixed(2)}', cRed, 9),
+                                                                     ^
+lib/screens/all_screens.dart:2704:19: Error: A value of type 'Widget/*1*/' can't be assigned to a variable of type 
+'Widget/*2*/'.
+ - 'Widget/*1*/' is from 'package:flutter/src/widgets/framework.dart' 
+('/C:/flutter/packages/flutter/lib/src/widgets/framework.dart').
+ - 'Widget/*2*/' is from 'package:pdf/src/widgets/widget.dart' 
+('/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/pdf-3.12.0/lib/src/widgets/widget.dart').
+                  _tblCell('-Rs.\${saved.toStringAsFixed(2)}', cRed, 9),
+                  ^
+lib/screens/all_screens.dart:2717:25: Error: The method '_amountInWords' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_amountInWords'.
+                pw.Text(_amountInWords(grandTotal), style: pw.TextStyle(fontSize: 10, fontWeight: pw.FontWeight.bold, 
+color: cDark)),
+                        ^^^^^^^^^^^^^^
+lib/screens/all_screens.dart:2722:17: Error: The method '_totLine' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_totLine'.
+                _totLine('Base Amount (excl. GST):', 'Rs.\${baseAmt.toStringAsFixed(2)}', cGrey, cDark, false),
+                ^^^^^^^^
+lib/screens/all_screens.dart:2724:17: Error: The method '_totLine' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_totLine'.
+                _totLine('Total GST:', 'Rs.\${gstTotal.toStringAsFixed(2)}', cGrey, cDark, false),
+                ^^^^^^^^
+lib/screens/all_screens.dart:2726:17: Error: The method '_totLine' isn't defined for the type 
+'_SavedInvoicesScreenState'.
+ - '_SavedInvoicesScreenState' is from 'package:stockpharm360/screens/all_screens.dart' 
+('lib/screens/all_screens.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_totLine'.
+                _totLine('Adjustment:', 'Rs.0.00', cGrey, cDark, false),
+                ^^^^^^^^
+lib/screens/payment_screen.dart:94:22: Error: The argument type 'int' can't be assigned to the parameter type 'String'.
+        amount:      _total,
+                     ^
+lib/screens/license_upload_screen.dart:347:35: Error: Not a constant expression.
+            builder: (_) => const PaymentScreen(initialPlan: 'pro'))),
+                                  ^^^^^^^^^^^^^
+lib/services/printer_service.dart:33:54: Error: No named parameter with the name 'macPaddress'.
+      final ok = await PrintBluetoothThermal.connect(macPaddress: dev.macAdress);
+                                                     ^^^^^^^^^^^
+/C:/Users/karan/AppData/Local/Pub/Cache/hosted/pub.dev/print_bluetooth_thermal-1.1.9/lib/print_bluetooth_thermal.dart:8
+7:23: Context: Found this candidate, but the arguments don't match.
+  static Future<bool> connect({required String macPrinterAddress}) async {
+                      ^^^^^^^
+Target kernel_snapshot_program failed: Exception
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileFlutterBuildRelease'.
+> Process 'command 'C:\flutter\bin\flutter.bat'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 50s
+Running Gradle task 'assembleRelease'...                           50.8s
+Gradle task assembleRelease failed with exit code 1
